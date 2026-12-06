@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="MarketDeck Insights and News Intelligence (Synthetic Data)">
+  <rect width="960" height="600" rx="16" fill="#080A0E"/>
+  <rect x="0" y="0" width="960" height="56" rx="16" fill="#0D1016"/>
+  <rect x="0" y="40" width="960" height="16" fill="#0D1016"/>
+  <line x1="0" y1="56" x2="960" y2="56" stroke="#FFFFFF1A"/>
+  <text x="24" y="34" fill="#F2F1EC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="17" font-weight="700">MarketDeck</text>
+  <text x="152" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Markets</text>
+  <rect x="210" y="16" width="76" height="24" rx="12" fill="#17273D"/>
+  <text x="226" y="32" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="600">Insights</text>
+  <text x="304" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Portfolio</text>
+  <text x="372" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Learn</text>
+  <text x="742" y="32" fill="#5D6571" font-family="-apple-system, Arial, sans-serif" font-size="11">SYNTHETIC SHOWCASE DATA</text>
+
+  <!-- Left Column: Deterministic Educational Ideas -->
+  <rect x="24" y="76" width="452" height="500" rx="14" fill="#0D1016" stroke="#FFFFFF1C"/>
+  <text x="44" y="108" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">Explore Ideas (Deterministic Engine v1.2.0)</text>
+  <text x="44" y="128" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Profile: Growth · Long Horizon · Zero PII sent to external AI</text>
+
+  <!-- Idea Card 1 -->
+  <rect x="44" y="146" width="412" height="196" rx="12" fill="#12161D" stroke="#74C69D55"/>
+  <text x="62" y="174" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">VXUS</text>
+  <text x="118" y="174" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Total International Stock ETF</text>
+  <rect x="358" y="156" width="82" height="26" rx="13" fill="#74C69D22"/>
+  <text x="372" y="173" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="700">Match 89</text>
+
+  <text x="62" y="202" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11">Fit 92 · Diversification 95 · Suitability 95 · Market 55 · Overlap 0</text>
+  <text x="62" y="226" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5">• Adds non-U.S. equity exposure where holdings are U.S.-heavy.</text>
+  <text x="62" y="246" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5">• Broad core mandate reduces single-sector concentration.</text>
+  <text x="62" y="266" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Risk: International equities carry currency &amp; geopolitical risk.</text>
+  <rect x="62" y="284" width="376" height="42" rx="8" fill="#0D1016" stroke="#FFFFFF14"/>
+  <text x="74" y="302" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="600">LANGUAGE GUARD PASSED · AUDIT HASH 8f3c...a21e</text>
+  <text x="74" y="318" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">Prose-only provider received frozen reasonCodes + scores only.</text>
+
+  <!-- Idea Card 2 -->
+  <rect x="44" y="358" width="412" height="196" rx="12" fill="#12161D" stroke="#FFFFFF1A"/>
+  <text x="62" y="386" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">BND</text>
+  <text x="108" y="386" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Total Bond Market ETF</text>
+  <rect x="358" y="368" width="82" height="26" rx="13" fill="#93C5FD22"/>
+  <text x="372" y="385" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="700">Match 76</text>
+  <text x="62" y="414" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11">Fit 74 · Diversification 82 · Suitability 95 · Market 50 · Overlap 0</text>
+  <text x="62" y="438" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5">• Adds investment-grade fixed-income balance to equity holdings.</text>
+  <text x="62" y="458" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5">• Broad benchmark context is neutral (not a security forecast).</text>
+  <text x="62" y="478" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Risk: Bond prices fluctuate inversely with interest rates.</text>
+  <text x="62" y="534" fill="#5D6571" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Educational ideas only · Returns are not guaranteed.</text>
+
+  <!-- Right Column: News Intelligence Briefing -->
+  <rect x="496" y="76" width="440" height="500" rx="14" fill="#0D1016" stroke="#FFFFFF1C"/>
+  <text x="516" y="108" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">News Intelligence Briefing (news-rules-v1)</text>
+  <text x="516" y="128" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">12-rule classifier · 48h SHA-256 clustering · Ranked by owned holdings</text>
+
+  <!-- News Event 1 -->
+  <rect x="516" y="146" width="400" height="130" rx="12" fill="#12161D" stroke="#74C69D44"/>
+  <rect x="532" y="162" width="56" height="20" rx="6" fill="#74C69D26"/>
+  <text x="546" y="176" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">HIGH</text>
+  <text x="598" y="176" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">guidance_change · AAPL</text>
+  <text x="844" y="176" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Rank 87</text>
+  <text x="532" y="204" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Sample Corp Raises Full-Year Revenue Guidance</text>
+  <text x="532" y="226" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Why shown: You own AAPL · 3 clustered sources (48h window)</text>
+  <text x="532" y="246" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Evidence: reported_secondary · Impact Direction: unclear</text>
+  <text x="532" y="264" fill="#5D6571" font-family="-apple-system, Arial, sans-serif" font-size="10">eventId: evt_4b9a81c0e2f7...</text>
+
+  <!-- News Event 2 -->
+  <rect x="516" y="292" width="400" height="126" rx="12" fill="#12161D" stroke="#FFFFFF1A"/>
+  <rect x="532" y="308" width="76" height="20" rx="6" fill="#93C5FD26"/>
+  <text x="540" y="322" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">MODERATE</text>
+  <text x="618" y="322" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">sec_filing · MSFT</text>
+  <text x="844" y="322" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Rank 66</text>
+  <text x="532" y="350" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Sample Tech Files Form 10-Q Quarterly Report</text>
+  <text x="532" y="372" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Why shown: You own MSFT · 1 source · Canonicalized URL</text>
+  <text x="532" y="392" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Evidence: reported_secondary · Tracking params stripped</text>
+
+  <!-- News Event 3 (Demoted Rumor) -->
+  <rect x="516" y="434" width="400" height="120" rx="12" fill="#12161D" stroke="#E6BD6D44"/>
+  <rect x="532" y="450" width="52" height="20" rx="6" fill="#E6BD6D26"/>
+  <text x="545" y="464" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">LOW</text>
+  <text x="594" y="464" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">unconfirmed · Watchlist</text>
+  <text x="844" y="464" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Rank 38</text>
+  <text x="532" y="492" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Firm Reportedly Considering New Product Line</text>
+  <text x="532" y="514" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="11">Demoted (-15): Headline contains uncertainty/speculation.</text>
+  <text x="532" y="534" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Evidence: unconfirmed · Commentary &amp; rumors never top feed</text>
+</svg>

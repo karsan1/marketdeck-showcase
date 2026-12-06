@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-label="MarketDeck Intelligence and Guardrails Pipeline">
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#74C69D"/>
+    </marker>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E58479"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="480" rx="16" fill="#080A0E"/>
+  <text x="36" y="44" fill="#F2F1EC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="21" font-weight="700">Deterministic Intelligence, Prose-Only LLM Boundary &amp; Compliance Guard</text>
+  <text x="36" y="66" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="13">Selection and scoring remain 100% deterministic; no user PII or holdings cross into explanation providers</text>
+
+  <!-- Track A: Recommendations -->
+  <text x="36" y="102" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.08em">TRACK A — EDUCATIONAL RECOMMENDATION ENGINE (PURE TYPESCRIPT)</text>
+
+  <rect x="36" y="116" width="188" height="122" rx="10" fill="#0D1016" stroke="#FFFFFF26"/>
+  <text x="52" y="142" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Authoritative Inputs</text>
+  <text x="52" y="164" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Re-derived 6 risk factors</text>
+  <text x="52" y="182" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Portfolio exposure map</text>
+  <text x="52" y="200" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• 5-benchmark regime</text>
+  <text x="52" y="218" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Stale context = weight 0</text>
+
+  <rect x="254" y="116" width="212" height="122" rx="10" fill="#0D1016" stroke="#FFFFFF26"/>
+  <text x="270" y="142" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Deterministic Scoring</text>
+  <text x="270" y="164" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Hard risk-band filters</text>
+  <text x="270" y="182" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• 45% Fit · 30% Div · 15% Mkt</text>
+  <text x="270" y="200" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• 10% Suit − Overlap Penalty</text>
+  <text x="270" y="218" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10.5">98 reviewed ETFs &amp; equities</text>
+
+  <rect x="496" y="116" width="276" height="122" rx="10" fill="#17273D" stroke="#93C5FD66"/>
+  <text x="512" y="142" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Prose-Only Explanation Boundary</text>
+  <text x="512" y="164" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11">Object.freeze({ symbol, reasonCodes, scores })</text>
+  <text x="512" y="183" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Zero PII, holdings, or credentials passed</text>
+  <text x="512" y="200" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Default: deterministic template provider</text>
+  <text x="512" y="218" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="10.5">• Future LLM cannot alter symbol/scores</text>
+
+  <rect x="802" y="116" width="282" height="122" rx="10" fill="#12161D" stroke="#E5847988"/>
+  <text x="818" y="142" fill="#E58479" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">Fail-Closed Language Guard</text>
+  <text x="818" y="164" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11">assertEducationalLanguage(explanations)</text>
+  <text x="818" y="183" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Blocks: "safe investment", "cannot lose",</text>
+  <text x="818" y="200" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">  "will outperform", "perfect time to buy"</text>
+  <text x="818" y="218" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5">• Emits audit metadata + content hash</text>
+
+  <line x1="224" y1="177" x2="252" y2="177" stroke="#93C5FD" stroke-width="2" marker-end="url(#a1)"/>
+  <line x1="466" y1="177" x2="494" y2="177" stroke="#93C5FD" stroke-width="2" marker-end="url(#a1)"/>
+  <line x1="772" y1="177" x2="800" y2="177" stroke="#E58479" stroke-width="2" marker-end="url(#a3)"/>
+
+  <!-- Track B: News Intelligence -->
+  <text x="36" y="294" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.08em">TRACK B — DETERMINISTIC NEWS INTELLIGENCE &amp; BRIEFING RANKING</text>
+
+  <rect x="36" y="308" width="232" height="128" rx="10" fill="#0D1016" stroke="#FFFFFF26"/>
+  <text x="52" y="334" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">1. Canonicalize &amp; Validate</text>
+  <text x="52" y="356" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• HTTPS-only, no URL creds</text>
+  <text x="52" y="374" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Strip utm_*, fbclid, gclid</text>
+  <text x="52" y="392" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Window: [now - 8d, now + 1h]</text>
+  <text x="52" y="410" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Cap: 250 candidates/batch</text>
+
+  <rect x="298" y="308" width="244" height="128" rx="10" fill="#0D1016" stroke="#FFFFFF26"/>
+  <text x="314" y="334" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">2. 12-Rule Event Classifier</text>
+  <text x="314" y="356" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Guidance/M&amp;A (80) · Earnings (65)</text>
+  <text x="314" y="374" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• SEC/Buyback/Leadership (50)</text>
+  <text x="314" y="392" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="11">• Opinion/preview → demoted</text>
+  <text x="314" y="410" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="11">• Speculation → unconfirmed (-15)</text>
+
+  <rect x="572" y="308" width="236" height="128" rx="10" fill="#0D1016" stroke="#FFFFFF26"/>
+  <text x="588" y="334" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">3. 48h Event Clustering</text>
+  <text x="588" y="356" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• NFKC normalized headline key</text>
+  <text x="588" y="374" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Stable evt_SHA256(url) ID</text>
+  <text x="588" y="392" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Preserves firstSeenAt history</text>
+  <text x="588" y="410" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• impactDirection = "unclear"</text>
+
+  <rect x="838" y="308" width="246" height="128" rx="10" fill="#12161D" stroke="#74C69D66"/>
+  <text x="854" y="334" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">4. Briefing Ranker</text>
+  <text x="854" y="356" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11">0.65·Imp + 0.25·Rel + 0.10·Fresh</text>
+  <text x="854" y="376" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Owned holding: Rel = 100</text>
+  <text x="854" y="394" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Watchlist symbol: Rel = 70</text>
+  <text x="854" y="412" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">• Powers Insights &amp; Close Report</text>
+
+  <line x1="268" y1="372" x2="296" y2="372" stroke="#74C69D" stroke-width="2" marker-end="url(#a2)"/>
+  <line x1="542" y1="372" x2="570" y2="372" stroke="#74C69D" stroke-width="2" marker-end="url(#a2)"/>
+  <line x1="808" y1="372" x2="836" y2="372" stroke="#74C69D" stroke-width="2" marker-end="url(#a2)"/>
+</svg>

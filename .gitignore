@@ -1,0 +1,35 @@
+# Secrets, environment files, and certificates
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.crt
+*.key
+*.p12
+*.mobileprovision
+
+# Dependencies and build outputs
+node_modules/
+.next/
+.next-*/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs and local artifacts
+logs/
+*.log
+artifacts/
+outputs/
+tmp/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

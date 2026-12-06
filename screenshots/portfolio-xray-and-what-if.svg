@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="MarketDeck Portfolio X-Ray and What-If Simulator (Synthetic Data)">
+  <rect width="960" height="600" rx="16" fill="#080A0E"/>
+  <rect x="0" y="0" width="960" height="56" rx="16" fill="#0D1016"/>
+  <rect x="0" y="40" width="960" height="16" fill="#0D1016"/>
+  <line x1="0" y1="56" x2="960" y2="56" stroke="#FFFFFF1A"/>
+  <text x="24" y="34" fill="#F2F1EC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="17" font-weight="700">MarketDeck</text>
+  <text x="152" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Markets</text>
+  <text x="216" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Insights</text>
+  <rect x="276" y="16" width="78" height="24" rx="12" fill="#17273D"/>
+  <text x="291" y="32" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="600">Portfolio</text>
+  <text x="372" y="32" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Learn</text>
+  <text x="742" y="32" fill="#5D6571" font-family="-apple-system, Arial, sans-serif" font-size="11">SYNTHETIC SHOWCASE DATA</text>
+
+  <!-- Summary Banner -->
+  <rect x="24" y="76" width="912" height="96" rx="14" fill="#0D1016" stroke="#FFFFFF1C"/>
+  <text x="44" y="104" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">KNOWN STOCK &amp; ETF SUBTOTAL (USD · SAMPLE PORTFOLIO)</text>
+  <text x="44" y="144" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="34" font-weight="700">$48,250.00</text>
+  <text x="260" y="140" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="600">+$6,120.00 (+14.5%) Approx. Gain</text>
+  <text x="640" y="114" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Valuation Coverage: <tspan fill="#74C69D" font-weight="600">100%</tspan></text>
+  <text x="640" y="136" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Known Underlying Look-Through: <tspan fill="#93C5FD" font-weight="600">92.4%</tspan></text>
+  <text x="640" y="156" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Est. Annual ETF Fees: $14.80/yr</text>
+
+  <!-- Left Panel: Portfolio X-Ray -->
+  <rect x="24" y="192" width="444" height="384" rx="14" fill="#0D1016" stroke="#FFFFFF1C"/>
+  <text x="44" y="224" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">Portfolio X-Ray (Direct + ETF Look-Through)</text>
+  <text x="44" y="244" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Aggregates direct stock positions with constituent weights inside VTI &amp; QQQ</text>
+
+  <!-- Exposure Row 1 -->
+  <text x="44" y="284" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">AAPL</text>
+  <text x="104" y="284" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Direct $6,400 + Funds $1,820</text>
+  <text x="402" y="284" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">17.0%</text>
+  <rect x="44" y="294" width="400" height="8" rx="4" fill="#12161D"/>
+  <rect x="44" y="294" width="212" height="8" rx="4" fill="#93C5FD"/>
+
+  <!-- Exposure Row 2 -->
+  <text x="44" y="336" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">MSFT</text>
+  <text x="104" y="336" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Direct $5,200 + Funds $1,690</text>
+  <text x="402" y="336" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">14.3%</text>
+  <rect x="44" y="346" width="400" height="8" rx="4" fill="#12161D"/>
+  <rect x="44" y="346" width="178" height="8" rx="4" fill="#93C5FD"/>
+
+  <!-- Exposure Row 3 -->
+  <text x="44" y="388" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">NVDA</text>
+  <text x="104" y="388" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Direct $0 + Funds $1,440</text>
+  <text x="408" y="388" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="600">3.0%</text>
+  <rect x="44" y="398" width="400" height="8" rx="4" fill="#12161D"/>
+  <rect x="44" y="398" width="64" height="8" rx="4" fill="#74C69D"/>
+
+  <!-- Sector Breakdown -->
+  <line x1="44" y1="432" x2="444" y2="432" stroke="#FFFFFF18"/>
+  <text x="44" y="458" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="700">SECTOR ALLOCATION (LOOK-THROUGH)</text>
+  <text x="44" y="484" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12">Information Technology</text>
+  <text x="404" y="484" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="12" font-weight="600">38.2%</text>
+  <text x="44" y="508" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12">Financials &amp; Industrials</text>
+  <text x="404" y="508" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12">24.6%</text>
+  <text x="44" y="532" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12">Health Care &amp; Consumer</text>
+  <text x="404" y="532" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12">21.9%</text>
+  <text x="44" y="556" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Unclassified / Non-U.S. Remainder: 15.3%</text>
+
+  <!-- Right Panel: BigInt What-If Simulator -->
+  <rect x="488" y="192" width="448" height="384" rx="14" fill="#0D1016" stroke="#74C69D44"/>
+  <text x="508" y="224" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">What-If Simulator (Fixed-Point BigInt)</text>
+  <text x="508" y="244" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11.5">Pure deterministic simulation · Zero I/O · 18-decimal precision</text>
+
+  <rect x="508" y="264" width="408" height="92" rx="10" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="524" y="288" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">SCENARIO INPUTS</text>
+  <text x="524" y="312" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12.5">New Contribution: <tspan font-weight="700">+$2,500.00</tspan> into <tspan fill="#93C5FD" font-weight="700">VXUS</tspan></text>
+  <text x="524" y="336" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12.5">Price Shock: <tspan fill="#E58479" font-weight="700">-10%</tspan> across <tspan font-weight="600">Largest Holding (AAPL)</tspan></text>
+
+  <rect x="508" y="374" width="196" height="84" rx="10" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="524" y="398" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">PROJECTED ENDING VALUE</text>
+  <text x="524" y="428" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="22" font-weight="700">$50,110.00</text>
+  <text x="524" y="448" fill="#E58479" font-family="-apple-system, Arial, sans-serif" font-size="11">Market Impact: -$640.00</text>
+
+  <rect x="720" y="374" width="196" height="84" rx="10" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="736" y="398" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">VXUS ALLOCATION SHIFT</text>
+  <text x="736" y="428" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="22" font-weight="700">8.2% → 12.9%</text>
+  <text x="736" y="448" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Target 15.0% · Gap -2.1 pts</text>
+
+  <rect x="508" y="476" width="408" height="80" rx="10" fill="#17273D66" stroke="#93C5FD44"/>
+  <text x="524" y="498" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">DISCLOSURE &amp; GUARDRAIL</text>
+  <text x="524" y="518" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Hypothetical scenario only, not a forecast or recommendation.</text>
+  <text x="524" y="536" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">No trades, taxes, fees, or FX changes are modeled.</text>
+</svg>

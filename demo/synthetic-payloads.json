@@ -1,0 +1,158 @@
+{
+  "_notice": "100% synthetic showcase payloads illustrating MarketDeck's versioned API contracts. No real user, account, or live market data is included.",
+  "quotesResponseV1": {
+    "quotes": {
+      "AAPL": {
+        "symbol": "AAPL",
+        "price": 214.8,
+        "change": 3.0,
+        "changePercent": 1.42,
+        "open": 211.9,
+        "high": 215.4,
+        "low": 211.2,
+        "previousClose": 211.8,
+        "observedAt": "2026-10-24T15:42:00.000Z",
+        "retrievedAt": "2026-10-24T15:42:14.000Z",
+        "stale": false
+      }
+    },
+    "nextRefreshAt": {
+      "AAPL": 1792856594
+    },
+    "failures": {}
+  },
+  "recommendationResponseV1": {
+    "schemaVersion": 1,
+    "state": "ready",
+    "engineVersion": "1.2.0",
+    "universeVersion": "1.0.0",
+    "metadataAsOf": "2026-10-01",
+    "audit": {
+      "generatedAt": 1792856534000,
+      "profileSchemaVersion": 1,
+      "portfolioSchemaVersion": 1,
+      "marketContextVersion": 1,
+      "profileUpdatedAt": 1792850000000,
+      "profileLabel": "Growth",
+      "profileGoal": "long-term-growth",
+      "profileHorizon": "10-plus-years"
+    },
+    "marketContext": {
+      "calculatedAt": 1792856400000,
+      "sourceAsOf": 1792785600000,
+      "stale": false,
+      "status": "available",
+      "benchmarks": {
+        "VXUS": {
+          "symbol": "VXUS",
+          "sourceAsOf": 1792785600000,
+          "stale": false,
+          "trend": "positive",
+          "momentum": "neutral",
+          "volatility": "normal"
+        }
+      },
+      "warnings": []
+    },
+    "ideas": [
+      {
+        "symbol": "VXUS",
+        "name": "Total International Stock ETF (Sample)",
+        "securityType": "etf",
+        "category": "core-diversification",
+        "matchScore": 89,
+        "scores": {
+          "userFit": 92,
+          "diversificationBenefit": 95,
+          "qualitySuitability": 95,
+          "marketContext": 55,
+          "overlapPenalty": 0
+        },
+        "reasonCodes": [
+          "ESTABLISHED_SECURITY",
+          "BROAD_FUND_CORE_FIT",
+          "ADDS_INTERNATIONAL_DIVERSIFICATION"
+        ],
+        "explanations": [
+          "Included in MarketDeck's reviewed research universe for educational comparison.",
+          "Broad mandate designed to provide diversified core exposure.",
+          "Adds non-U.S. equity exposure where current holdings are U.S.-concentrated."
+        ],
+        "risks": [
+          "International equities carry currency, market, and geopolitical risks; returns are not guaranteed."
+        ],
+        "overlapWarning": null,
+        "positionWeights": "exact"
+      }
+    ]
+  },
+  "newsBriefingEventV1": {
+    "schemaVersion": 1,
+    "eventId": "evt_4b9a81c0e2f79d12c8e0b1a4f93e6d11",
+    "headline": "Sample Corp Raises Full-Year Revenue Guidance",
+    "symbols": ["AAPL"],
+    "category": "guidance_change",
+    "evidenceStatus": "reported_secondary",
+    "importance": {
+      "score": 80,
+      "tier": "High",
+      "reasons": [
+        "Headline reports a change to company guidance or outlook.",
+        "Attributed report from the news feed."
+      ],
+      "ruleVersion": "news-rules-v1"
+    },
+    "impactDirection": "unclear",
+    "relationship": "owned",
+    "displayRank": 87,
+    "whyShown": "You own AAPL.",
+    "publishedAt": "2026-10-24T13:15:00.000Z",
+    "firstSeenAt": "2026-10-24T13:18:00.000Z",
+    "updatedAt": "2026-10-24T13:18:00.000Z",
+    "sources": [
+      {
+        "sourceId": "provider:900001",
+        "publisher": "Example Financial Wire",
+        "title": "Sample Corp Raises Full-Year Revenue Guidance",
+        "url": "https://news.example.com/articles/sample-corp-guidance",
+        "publishedAt": "2026-10-24T13:15:00.000Z"
+      }
+    ]
+  },
+  "portfolioXrayV1": {
+    "schemaVersion": 1,
+    "asOf": "2026-10-24T15:42:00.000Z",
+    "unknownCurrencyPositions": 0,
+    "groups": [
+      {
+        "currency": "USD",
+        "eligibleValue": 48250,
+        "excludedValue": 0,
+        "unvaluedPositions": 0,
+        "stalePositions": 0,
+        "knownUnderlyingFraction": 0.924,
+        "unclassifiedValue": 7382.25,
+        "underlying": [
+          {
+            "symbol": "AAPL",
+            "direct": 6400,
+            "funds": [{ "symbol": "VTI", "value": 1820 }],
+            "value": 8220,
+            "fraction": 0.1704
+          }
+        ],
+        "funds": [
+          {
+            "symbol": "VTI",
+            "expenseRatio": 0.0003,
+            "annualEstimate": 9.6,
+            "retrievedAt": "2026-10-24T00:00:00.000Z",
+            "holdingsAsOf": "2026-09-30",
+            "stale": false,
+            "compositionAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}
