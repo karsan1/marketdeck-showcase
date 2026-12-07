@@ -1,5 +1,7 @@
 # MarketDeck — Engineering Showcase
 
+[![CI](https://github.com/karsan1/marketdeck-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/karsan1/marketdeck-showcase/actions/workflows/ci.yml)
+
 **MarketDeck** is a multi-platform, local-first stock-market intelligence and portfolio analytics application built across **Next.js (Web)**, **SwiftUI (iOS/iPadOS 18+)**, and **Kotlin / Jetpack Compose (Android, pre-release)**, backed by **Supabase Auth/PostgreSQL**.
 
 [**Guided Demo**](demo/README.md) · [**Architecture**](docs/architecture.md) · [**Runnable Code**](examples/README.md) · [**Benchmarks**](docs/benchmarks.md) · [**Engineering Decisions**](docs/engineering-decisions.md) · [**Security**](docs/security.md)
