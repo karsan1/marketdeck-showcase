@@ -25,9 +25,10 @@ Located in `lib/supabase/database-tls.ts`:
 - Requires **exactly one** CA certificate source (`SUPABASE_DB_CA_BASE64` or `SUPABASE_DB_CA_PATH`), verifies strict base64 round-trip encoding, PEM framing, and parses the certificate with Node's `X509Certificate` before returning `{ rejectUnauthorized: true, ca }`.
 
 ### Domain-Separated HMAC-SHA256 Cross-Environment Proofs
-Located in `lib/market-admission.ts` ([sanitized example](../examples/04-hmac-cross-env-admission.ts)):
+Located in `lib/market-admission.ts` ([runnable example](../examples/04-hmac-cross-env-admission.ts)):
 - Authenticates internal Sandbox-to-Production rate-limit reservation calls with `HMAC-SHA256(key, "marketdeck.finnhub-admission.v1\n<timestamp>.<nonce>.<body>")`.
-- Enforces HTTPS-only origins without embedded credentials, `redirect: "error"`, `1,024`-byte body cap, `30`-second clock-skew replay window, UUID nonce format, `timingSafeEqual` verification, and strict 2-key operation allowlisting (`reserve` or `cooldown` only).
+- Enforces HTTPS-only origins without embedded credentials, `redirect: "error"`, `1,024`-byte body cap, `30`-second clock-skew window, UUID nonce syntax check, `timingSafeEqual` verification, and strict 2-key operation allowlisting (`reserve` or `cooldown` only).
+- **Known Limitation (Duplicate-Nonce Window):** The stateless handler validates UUID nonce syntax and the `30`-second timestamp window, but does **not** persist seen nonces. A captured request could be replayed within that 30-second window (bounded in impact to consuming rate-limit permits or extending a provider cooldown; no user or financial data crosses this boundary). Full single-use replay protection requires a short-lived nonce deduplication store (`TTL ≥ 60s`).
 
 ---
 

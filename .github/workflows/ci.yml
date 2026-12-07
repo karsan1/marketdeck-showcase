@@ -1,0 +1,85 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Typecheck & Tests (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+
+  security-and-links:
+    name: Secret Scan & Markdown Link Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run secret pattern and Markdown link audit
+        run: |
+          python3 - <<'PY'
+          import json, re, sys, xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          root = Path(".")
+          excluded = {".git", "node_modules"}
+          files = [p for p in root.rglob("*") if p.is_file() and not (excluded & set(p.parts))]
+
+          patterns = [
+              (r"BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY", "Private key"),
+              (r"sb_secret_|sbp_|eyJhbGciOi", "Supabase or JWT token"),
+              (r"FINNHUB_API_KEY\s*=\s*['\"]?[A-Za-z0-9]{15,}", "Hardcoded Finnhub key"),
+              (r"https://[a-z0-9]{12,}\.supabase\.co", "Real Supabase project URL"),
+              (r"https://[a-z0-9-]+\.vercel\.app", "Real Vercel deployment URL"),
+          ]
+
+          failures = []
+          for f in files:
+              if f.suffix in {".png", ".jpg", ".jpeg", ".webp"} or f.name == "package-lock.json":
+                  continue
+              if f.as_posix() == ".github/workflows/ci.yml":
+                  continue
+              text = f.read_text(encoding="utf-8", errors="ignore")
+              for pat, label in patterns:
+                  if re.search(pat, text):
+                      failures.append(f"SECRET MATCH ({label}) in {f}")
+
+          # Validate JSON & SVGs
+          json.loads((root / "demo/synthetic-payloads.json").read_text(encoding="utf-8"))
+          for svg in root.rglob("*.svg"):
+              if not (excluded & set(svg.parts)):
+                  ET.parse(svg)
+
+          # Validate relative Markdown links
+          link_re = re.compile(r'!?\[[^\]]*\]\(([^)]+)\)')
+          for md in root.rglob("*.md"):
+              if excluded & set(md.parts):
+                  continue
+              for target in link_re.findall(md.read_text(encoding="utf-8")):
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  clean = target.split("#")[0]
+                  if not (md.parent / clean).resolve().exists():
+                      failures.append(f"BROKEN LINK in {md}: {target}")
+
+          if failures:
+              print("\n".join(failures))
+              sys.exit(1)
+          print(f"Security, JSON, SVG, and link checks passed across {len(files)} files.")
+          PY

@@ -1,13 +1,20 @@
 /**
  * MarketDeck Showcase — Example 01: Prose-Only Explanation Boundary & Fail-Closed Compliance Guard
  *
+ * Status: Independently runnable module (tested in `tests/explanation-guardrail.test.ts`).
  * Origin: Sanitized excerpt from `lib/recommendations/explanation-provider.ts` and `lib/recommendations/language.ts`.
  *
  * Demonstrates:
  * - Separating deterministic financial scoring from natural-language explanation generation.
  * - Passing only deeply frozen, PII-free factors (`symbol`, `reasonCodes`, `scores`) to an
  *   optional explanation provider so a future LLM cannot see user profiles/holdings or alter rankings.
- * - Failing closed on prohibited investment claims, guarantees, or buy-timing language.
+ * - Failing closed on known prohibited investment claims, guarantees, or buy-timing language.
+ *
+ * Known Limitation:
+ * - Regex pattern matching is a deterministic defense-in-depth floor, not a semantic compliance
+ *   engine. It catches known prohibited phrases (e.g., "safe investment", "will outperform") but
+ *   cannot catch arbitrary paraphrases ("zero downside risk") or obfuscated homoglyphs. Any future
+ *   generative LLM integration requires additional semantic evaluation and compliance review.
  *
  * Omitted Dependencies:
  * - Full `Recommendation` domain types (`./types`) and deterministic template map (`./explanations`).

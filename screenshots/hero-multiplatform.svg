@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="MarketDeck Multi-Platform Hero Illustrative Mockup (Web, iOS, Android)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080A0E"/>
+      <stop offset="100%" stop-color="#0D131E"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#74C69D" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#74C69D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="540" rx="20" fill="url(#bgGrad)"/>
+
+  <!-- Header Badge -->
+  <rect x="36" y="24" width="290" height="26" rx="13" fill="#17273D" stroke="#93C5FD44"/>
+  <text x="52" y="41" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="11.5" font-weight="600">ILLUSTRATIVE MOCKUP · SYNTHETIC DATA</text>
+  <text x="900" y="41" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="12">Web (Prod) · iOS/iPadOS (Prod) · Android (Pre-Release)</text>
+
+  <!-- 1. Desktop Web Frame (Left) -->
+  <rect x="36" y="68" width="660" height="436" rx="16" fill="#0D1016" stroke="#FFFFFF26" stroke-width="1.5"/>
+  <!-- Browser Chrome -->
+  <rect x="36" y="68" width="660" height="38" rx="16" fill="#12161D"/>
+  <rect x="36" y="90" width="660" height="16" fill="#12161D"/>
+  <circle cx="58" cy="87" r="5" fill="#E5847988"/>
+  <circle cx="76" cy="87" r="5" fill="#E6BD6D88"/>
+  <circle cx="94" cy="87" r="5" fill="#74C69D88"/>
+  <text x="122" y="91" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="12.5" font-weight="700">MarketDeck Web</text>
+  <text x="242" y="91" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="11">Next.js 16 · React 19 · Lightweight Charts</text>
+  <rect x="596" y="77" width="84" height="20" rx="10" fill="#74C69D22"/>
+  <text x="611" y="91" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="600">Production</text>
+
+  <!-- Web Market Bar -->
+  <rect x="54" y="120" width="128" height="28" rx="8" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="66" y="138" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">SPY</text>
+  <text x="108" y="138" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11.5">+0.64%</text>
+
+  <rect x="192" y="120" width="128" height="28" rx="8" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="204" y="138" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">QQQ</text>
+  <text x="246" y="138" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11.5">+0.92%</text>
+
+  <rect x="330" y="120" width="128" height="28" rx="8" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="342" y="138" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">DIA</text>
+  <text x="384" y="138" fill="#E58479" font-family="-apple-system, Arial, sans-serif" font-size="11.5">-0.18%</text>
+
+  <rect x="556" y="120" width="122" height="28" rx="14" fill="#12161D" stroke="#74C69D55"/>
+  <circle cx="572" cy="134" r="4" fill="#74C69D"/>
+  <text x="583" y="138" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">NY Regular</text>
+
+  <!-- Web 2x2 Cards -->
+  <!-- Card 1 -->
+  <rect x="54" y="162" width="304" height="154" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="70" y="188" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="15" font-weight="700">AAPL</text>
+  <text x="260" y="188" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">$214.80</text>
+  <text x="292" y="205" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">+1.42%</text>
+  <polyline points="70,276 112,268 154,262 196,266 238,244 280,236 338,220" fill="none" stroke="#74C69D" stroke-width="2.2"/>
+  <polygon points="70,276 112,268 154,262 196,266 238,244 280,236 338,220 338,292 70,292" fill="url(#cardGlow)"/>
+  <text x="70" y="304" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">1D · Shared 60s Cache · Fresh</text>
+
+  <!-- Card 2 -->
+  <rect x="374" y="162" width="304" height="154" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="390" y="188" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="15" font-weight="700">MSFT</text>
+  <text x="580" y="188" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">$428.15</text>
+  <text x="612" y="205" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">+0.88%</text>
+  <polyline points="390,274 432,264 474,268 516,254 558,248 600,234 658,224" fill="none" stroke="#74C69D" stroke-width="2.2"/>
+  <text x="390" y="304" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">1D · Shared 60s Cache · Fresh</text>
+
+  <!-- Card 3 -->
+  <rect x="54" y="330" width="304" height="154" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="70" y="356" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="15" font-weight="700">VTI</text>
+  <text x="260" y="356" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">$286.40</text>
+  <text x="292" y="373" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">+0.52%</text>
+  <polyline points="70,442 112,438 154,432 196,424 238,426 280,412 338,400" fill="none" stroke="#93C5FD" stroke-width="2.2"/>
+  <text x="70" y="472" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">6M · Split-Adjusted Daily</text>
+
+  <!-- Card 4 -->
+  <rect x="374" y="330" width="304" height="154" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="390" y="356" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="15" font-weight="700">VXUS</text>
+  <text x="588" y="356" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">$63.10</text>
+  <text x="614" y="373" fill="#E58479" font-family="-apple-system, Arial, sans-serif" font-size="11" font-weight="600">-0.31%</text>
+  <polyline points="390,410 432,416 474,422 516,420 558,434 600,440 658,448" fill="none" stroke="#E58479" stroke-width="2.2"/>
+  <text x="390" y="472" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="10">1D · Cached LKG Fallback</text>
+
+  <!-- 2. iOS iPhone Frame (Center-Right) -->
+  <rect x="722" y="68" width="212" height="436" rx="28" fill="#0D1016" stroke="#93C5FD55" stroke-width="1.8"/>
+  <rect x="794" y="80" width="68" height="10" rx="5" fill="#12161D"/>
+  <text x="742" y="114" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="700">iOS / iPadOS</text>
+  <rect x="852" y="100" width="66" height="18" rx="9" fill="#74C69D22"/>
+  <text x="863" y="113" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="9.5" font-weight="600">SwiftUI</text>
+
+  <rect x="738" y="128" width="180" height="162" rx="14" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="752" y="152" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">AAPL</text>
+  <text x="752" y="176" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="22" font-weight="700">$214.80</text>
+  <text x="752" y="194" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">+$3.00 (+1.42%)</text>
+  <polyline points="752,256 782,248 812,242 842,246 872,226 902,212" fill="none" stroke="#74C69D" stroke-width="2.2"/>
+  <text x="752" y="278" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="9.5">Swift Charts · 1D Live</text>
+
+  <rect x="738" y="304" width="180" height="84" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="752" y="326" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">PORTFOLIO X-RAY</text>
+  <text x="752" y="348" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="16" font-weight="700">$48,250.00</text>
+  <text x="752" y="368" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10.5">Look-Through 92.4%</text>
+
+  <rect x="738" y="400" width="180" height="84" rx="12" fill="#17273D66" stroke="#93C5FD44"/>
+  <text x="752" y="422" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">OFFLINE LEARN</text>
+  <text x="752" y="442" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">46 Bundled Lessons</text>
+  <text x="752" y="460" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">Local Reminders · Quizzes</text>
+
+  <!-- 3. Android Frame (Far Right) -->
+  <rect x="954" y="68" width="210" height="436" rx="24" fill="#0D1016" stroke="#E6BD6D55" stroke-width="1.6"/>
+  <circle cx="1059" cy="84" r="4" fill="#12161D"/>
+  <text x="974" y="114" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="700">Android</text>
+  <rect x="1062" y="100" width="84" height="18" rx="9" fill="#E6BD6D22"/>
+  <text x="1072" y="113" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="9.5" font-weight="600">Pre-Release</text>
+
+  <rect x="970" y="128" width="178" height="162" rx="14" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="984" y="150" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">INSIGHTS BRIEFING</text>
+  <rect x="984" y="162" width="46" height="16" rx="5" fill="#74C69D26"/>
+  <text x="994" y="174" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="9.5" font-weight="700">HIGH</text>
+  <text x="1038" y="174" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">AAPL · Rank 87</text>
+  <text x="984" y="198" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">Sample Corp Raises</text>
+  <text x="984" y="214" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="11.5" font-weight="600">Full-Year Guidance</text>
+  <text x="984" y="238" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="9.5">3 clustered sources · 48h</text>
+  <text x="984" y="256" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="9.5">Jetpack Compose · Kotlin</text>
+  <text x="984" y="276" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="9.5">Shared Backend &amp; Contracts</text>
+
+  <rect x="970" y="304" width="178" height="180" rx="12" fill="#12161D" stroke="#FFFFFF18"/>
+  <text x="984" y="328" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="10.5" font-weight="700">EXPLORE IDEAS</text>
+  <text x="984" y="352" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="700">VXUS · Match 89</text>
+  <text x="984" y="372" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">Deterministic 4-factor score</text>
+  <text x="984" y="392" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="10">✓ Language Guard Passed</text>
+  <text x="984" y="410" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">✓ Zero PII to External AI</text>
+  <text x="984" y="438" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="13" font-weight="700">BND · Match 76</text>
+  <text x="984" y="458" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="10">Fixed-income balance</text>
+</svg>

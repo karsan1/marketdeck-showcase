@@ -1,6 +1,8 @@
 /**
  * MarketDeck Showcase — Example 06: Per-Owner Advisory-Locked PostgreSQL Transaction Wrapper
  *
+ * Status: Educational excerpt (control flow unit-tested via mock pool in
+ * `tests/security-and-transactions.test.ts`; live lock contention requires multi-connection Postgres).
  * Origin: Sanitized excerpt from `src/server/product/transaction.ts`.
  *
  * Demonstrates:

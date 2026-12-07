@@ -1,11 +1,11 @@
-# Product Visuals (Synthetic Showcase Data)
+# Product Visuals & Social Preview
 
-All visuals in this directory are **synthetic UI showcase renders** built with MarketDeck's real dark-mode design tokens (`shared/design-tokens.json`: `#080A0E` background, `#0D1016` surface, `#12161D` raised cards, `#74C69D` positive/current, `#E58479` negative, `#E6BD6D` warning/stale, `#93C5FD` accent) and **100% fictional prices, holdings, and news items**.
+> **Mockup vs. Screenshot Distinction:** All UI images in this directory are **illustrative mockups rendered with 100% synthetic data** using MarketDeck's real dark-mode design tokens (`shared/design-tokens.json`). Real production screenshots are intentionally omitted here to keep the private `stocks-dashboard` repository isolated and ensure zero personal account or financial information is ever exposed.
 
-No real user accounts, brokerage connections, or personal financial records appear in any asset.
-
-| Visual | Screen Illustrated | Highlights Shown |
-| :--- | :--- | :--- |
-| [`markets-dashboard-desk.svg`](markets-dashboard-desk.svg) | Markets Desk Mode (2×2 Grid) | SPY/QQQ/DIA market bar, New York session status, 60s shared quote freshness, 1D/1M/6M/YTD/MAX ranges, OHLC stats |
-| [`portfolio-xray-and-what-if.svg`](portfolio-xray-and-what-if.svg) | Portfolio X-Ray & Fixed-Point What-If | Synthetic USD portfolio, ETF constituent look-through, annual fee estimates, `BigInt` contribution & shock simulator |
-| [`insights-and-news-intelligence.svg`](insights-and-news-intelligence.svg) | Insights & News Intelligence | Deterministic 4-factor match scores, language-guarded educational explanations, 12-rule clustered News Intelligence briefing |
+| Asset | Type | Purpose |
+| :--- | :---: | :--- |
+| [`hero-multiplatform.svg`](hero-multiplatform.svg) | Illustrative Mockup | Multi-platform README hero showing Web (Prod), iOS/iPadOS (Prod), and Android (Pre-Release) |
+| [`markets-dashboard-desk.svg`](markets-dashboard-desk.svg) | Illustrative Mockup | Markets Desk Mode (2×2 layout, SPY/QQQ/DIA bar, New York session status, freshness cues) |
+| [`portfolio-xray-and-what-if.svg`](portfolio-xray-and-what-if.svg) | Illustrative Mockup | Portfolio X-Ray ETF look-through and fixed-point `BigInt` What-If simulator |
+| [`insights-and-news-intelligence.svg`](insights-and-news-intelligence.svg) | Illustrative Mockup | Deterministic 4-factor match scores, language-guarded explanations, and clustered News Intelligence |
+| [`social-preview.png`](social-preview.png) | Branded Graphic (`1280×640`) | Ready-to-upload GitHub repository Social Preview image (Settings → General → Social preview); vector source in [`social-preview.svg`](social-preview.svg) |

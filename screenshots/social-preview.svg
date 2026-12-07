@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="MarketDeck Engineering Showcase GitHub Social Preview">
+  <defs>
+    <linearGradient id="spBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080A0E"/>
+      <stop offset="60%" stop-color="#0C111A"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#spBg)"/>
+  <!-- Subtle Grid -->
+  <g stroke="#FFFFFF0A" stroke-width="1">
+    <line x1="0" y1="160" x2="1280" y2="160"/>
+    <line x1="0" y1="320" x2="1280" y2="320"/>
+    <line x1="0" y1="480" x2="1280" y2="480"/>
+    <line x1="320" y1="0" x2="320" y2="640"/>
+    <line x1="640" y1="0" x2="640" y2="640"/>
+    <line x1="960" y1="0" x2="960" y2="640"/>
+  </g>
+
+  <!-- Brand Pill -->
+  <rect x="76" y="74" width="276" height="36" rx="18" fill="#17273D" stroke="#93C5FD55"/>
+  <circle cx="98" cy="92" r="5" fill="#74C69D"/>
+  <text x="114" y="97" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="14" font-weight="600">ENGINEERING SHOWCASE</text>
+
+  <!-- Main Title -->
+  <text x="76" y="194" fill="#F2F1EC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="68" font-weight="800">MarketDeck</text>
+  <text x="76" y="246" fill="#929AA7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif" font-size="25" font-weight="400">Multi-Platform Market Intelligence &amp; Portfolio Analytics</text>
+
+  <!-- 4 Pillar Cards -->
+  <rect x="76" y="302" width="268" height="148" rx="14" fill="#0D1016" stroke="#FFFFFF22"/>
+  <text x="98" y="338" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="700">MULTI-PLATFORM</text>
+  <text x="98" y="370" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="20" font-weight="700">Web · iOS · Android</text>
+  <text x="98" y="400" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="14">Next.js 16, SwiftUI, Compose</text>
+  <text x="98" y="422" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="13">29 shared contracts · 30 fixtures</text>
+
+  <rect x="364" y="302" width="268" height="148" rx="14" fill="#0D1016" stroke="#FFFFFF22"/>
+  <text x="386" y="338" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="700">ZERO-REDIS ADMISSION</text>
+  <text x="386" y="370" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="20" font-weight="700">PostgreSQL Leases</text>
+  <text x="386" y="400" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="14">Token-fenced 15s leases</text>
+  <text x="386" y="422" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="13">98% call reduction (50-way bench)</text>
+
+  <rect x="652" y="302" width="268" height="148" rx="14" fill="#0D1016" stroke="#FFFFFF22"/>
+  <text x="674" y="338" fill="#E6BD6D" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="700">AI-SAFE INTELLIGENCE</text>
+  <text x="674" y="370" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="20" font-weight="700">Deterministic Core</text>
+  <text x="674" y="400" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="14">Prose-only guard + 12-rule NLP</text>
+  <text x="674" y="422" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="13">2.11 ms p50 per 250-article batch</text>
+
+  <rect x="940" y="302" width="264" height="148" rx="14" fill="#0D1016" stroke="#FFFFFF22"/>
+  <text x="962" y="338" fill="#93C5FD" font-family="-apple-system, Arial, sans-serif" font-size="14" font-weight="700">VERIFIABLE CODE</text>
+  <text x="962" y="370" fill="#F2F1EC" font-family="-apple-system, Arial, sans-serif" font-size="20" font-weight="700">Runnable Examples</text>
+  <text x="962" y="400" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="14">BigInt math · AES-256-GCM</text>
+  <text x="962" y="422" fill="#74C69D" font-family="-apple-system, Arial, sans-serif" font-size="13">17 automated tests + PGlite SQL</text>
+
+  <!-- Footer -->
+  <line x1="76" y1="518" x2="1204" y2="518" stroke="#FFFFFF1A"/>
+  <text x="76" y="564" fill="#929AA7" font-family="-apple-system, Arial, sans-serif" font-size="18">github.com/karsan1/marketdeck-showcase</text>
+  <text x="838" y="564" fill="#5D6571" font-family="-apple-system, Arial, sans-serif" font-size="16">TypeScript · PostgreSQL · SwiftUI · Kotlin</text>
+</svg>

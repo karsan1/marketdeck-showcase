@@ -1,0 +1,22 @@
+{
+  "name": "marketdeck-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public engineering showcase for MarketDeck — multi-platform market intelligence and portfolio analytics.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "bench": "tsx benchmarks/run-benchmarks.ts",
+    "verify": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

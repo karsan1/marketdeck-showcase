@@ -1,14 +1,21 @@
 /**
  * MarketDeck Showcase — Example 04: Domain-Separated HMAC-SHA256 Cross-Environment Admission
  *
+ * Status: Independently runnable module (tested in `tests/security-and-transactions.test.ts`).
  * Origin: Sanitized excerpt from `lib/market-admission.ts`.
  *
  * Demonstrates:
  * - Safely sharing a single upstream provider rate-limit budget across Staging/Sandbox and
  *   Production without sharing database credentials, user accounts, or cached market prices.
- * - Domain-separated HMAC-SHA256 signing (`marketdeck.finnhub-admission.v1`), 30-second replay
- *   window, UUID nonce validation, `timingSafeEqual`, strict 1 KB body cap, and 3s fetch timeout.
+ * - Domain-separated HMAC-SHA256 signing (`marketdeck.finnhub-admission.v1`), 30-second clock-skew
+ *   window, UUID nonce format check, `timingSafeEqual`, strict 1 KB body cap, and 3s fetch timeout.
  * - Failing closed on invalid origins, redirects, bad signatures, or unavailable central admission.
+ *
+ * Security Review Note (Duplicate-Nonce Window):
+ * - This stateless handler validates UUID nonce syntax and enforces a 30-second timestamp window,
+ *   but does NOT persist seen nonces. A captured signed request could be replayed within that 30s
+ *   window (at worst consuming rate-limit permits or extending a cooldown). Full single-use replay
+ *   prevention requires a short-lived nonce deduplication store (TTL >= 60s).
  *
  * Sanitized / Omitted:
  * - Real deployment & database hostnames are replaced with `*.example.com` placeholders.

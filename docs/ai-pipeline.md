@@ -57,9 +57,10 @@ To prepare for optional natural-language explanations without sacrificing safety
    - A provider's `explain()` method receives **only** `Object.freeze({ symbol, reasonCodes, scores })` for a single already-selected security.
    - **Zero** user identity, questionnaire answers, portfolio holdings, dollar values, or API credentials ever cross this boundary.
    - Returned strings are validated for exact length alignment (`explanations.length === idea.reasonCodes.length`), non-empty content, and a `1,000`-character bound per fragment. Returned data can **only** populate `idea.explanations`—never alter `symbol`, `matchScore`, `scores`, or eligibility.
-2. **Fail-Closed Language Guard (`assertEducationalLanguage`):**
+2. **Fail-Closed Language Guard (`assertEducationalLanguage`) & Known Limitations:**
    - Every emitted explanation, risk note, market-context notice, and provider output is scanned against `PROHIBITED_IDEA_LANGUAGE` (`safe investment`, `cannot lose`, `can't lose`, `will outperform`, `perfect time to buy`, `guarantee`/`guaranteed`/`guarantees`).
-   - Only two explicit risk disclaimers (`are not guaranteed`, `does not guarantee`) are exempted; there is no general negation bypass. Any violation throws immediately and fails closed.
+   - Only two explicit risk disclaimers (`are not guaranteed`, `does not guarantee`) are exempted; there is no general negation bypass. Any match throws immediately and fails closed.
+   - **Limitation of Regex Guardrails:** Regular expressions provide a fast, deterministic defense-in-depth floor for curated templates and known prohibited phrases, **not** a complete semantic compliance engine. Regex alone cannot catch arbitrary paraphrases (e.g., *"virtually zero downside risk"*), Unicode homoglyphs, or contextual implications. Because production currently uses only deterministic templates, this risk is bounded today—but any future generative LLM provider requires additional semantic evaluation and formal compliance review before activation.
 3. **Auditability & Operational Privacy:**
    - Every response carries `audit` metadata (generation timestamp, schema versions, profile label/goal/horizon actually used, engine/universe versions).
    - Operational logs record only `{ outcome, cacheHit, durationMs }`—never UIDs, IPs, answers, holdings, or provider exceptions.
